@@ -1,0 +1,26 @@
+<section>
+    <h3>Add Student</h3>
+
+
+    <mat-form-field class="example-full-width">
+        <mat-label>Name</mat-label>
+        <input matInput [(ngModel)]="student.name">
+    </mat-form-field>
+
+    <mat-form-field class="example-full-width">
+        <mat-label>Age</mat-label>
+        <input matInput [(ngModel)]="student.age">
+    </mat-form-field>
+
+    <mat-form-field class="example-full-width">
+        <mat-label>Contact</mat-label>
+        <input matInput [(ngModel)]="student.contact">
+    </mat-form-field>
+
+    <mat-form-field class="example-full-width">
+        <mat-label>Course</mat-label>
+        <input matInput [(ngModel)]="student.course">
+    </mat-form-field>
+
+    <button matButton (click)="addStudent()" >Add</button>
+</section>
