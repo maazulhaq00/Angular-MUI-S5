@@ -5,6 +5,7 @@ import {MatFormFieldModule} from '@angular/material/form-field';
 import {MatButtonModule} from '@angular/material/button';
 import { FormsModule } from '@angular/forms';
 import { StudentService } from '../../services/student-service'
+import { Router } from '@angular/router';
 
 @Component({
   imports: [FormsModule, MatFormFieldModule, MatInputModule, MatButtonModule],
@@ -13,7 +14,7 @@ import { StudentService } from '../../services/student-service'
   templateUrl: './add-student.html',
 })
 export class AddStudent {
-  constructor(private studentService : StudentService){}
+  constructor(private studentService : StudentService, private router : Router ){}
 
   student : IStudent = {
     name: "",
@@ -24,11 +25,15 @@ export class AddStudent {
 
   addStudent() {
     this.studentService.addStudent(this.student)
+    
     this.student = {
       name: "",
       age: 0,
       contact: "",
       course: ""
     }
+
+    this.router.navigateByUrl('students')
+
   }
 }

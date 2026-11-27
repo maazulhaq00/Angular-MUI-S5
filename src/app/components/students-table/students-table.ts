@@ -12,7 +12,7 @@ import {MatTableModule} from '@angular/material/table';
 })
 export class StudentsTable {
   
-  displayedColumns : string[] = ['Student Name', 'Age', 'Course', 'Contact']
+  displayedColumns : string[] = ['name', 'age', 'course', 'contact']
   
   students : IStudent[] = []
 
